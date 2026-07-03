@@ -1,0 +1,25 @@
+# Tasks - HashBambo Community Web Development
+
+- `[x]` Setup & Assets Copying
+  - `[x]` Copy profile image `media__1782664072355.jpg` to `assets/profile.jpg`
+  - `[x]` Copy new banner image `media__1782665112737.jpg` to `assets/banner.png`
+- `[ ]` Markup updates (`index.html`)
+  - `[ ]` Add links for 'YouTube' and 'Profile' tabs in the header and footer
+  - `[ ]` Create YouTube Tab section with embedded video player and secondary media cards
+  - `[ ]` Create Profile Tab section with user statistics panel and a 'Registered Community' list
+- `[ ]` Stylesheet updates (`css/style.css`)
+  - `[ ]` Add rules for responsive aspect-ratio YouTube embeds and glow animations
+  - `[ ]` Add rules for user statistics grid, rank labels, and community roster item cards
+- `[ ]` Scripting updates (`js/main.js`)
+  - `[ ]` Add 'youtube' and 'profile' tabs to tab switching controller
+  - `[ ]` Initialize registered users database in `localStorage`
+  - `[ ]` Implement dynamic profile details renderer (Balance, Playtime, Claim blocks, etc.)
+  - `[ ]` Implement dynamic community roster generator showing all registered accounts
+  - `[ ]` Update register form submit event to save new users into the community roster
+- `[x]` Server & Scripting Utilities
+  - `[x]` Write simple Python local development server script (`server.py`)
+  - `[x]` Create C++ server ping tool console utility (`utils/server_ping.cpp`)
+  - `[x]` Create Dart server monitor console utility (`utils/server_monitor.dart`)
+- `[ ]` Verification & Launch
+  - `[ ]` Run manual verify checks for banner image, YouTube players, Profile rendering, and new user roster listing
+  - `[ ]` Create Walkthrough documentation (`walkthrough.md`)
